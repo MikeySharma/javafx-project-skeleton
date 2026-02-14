@@ -4,7 +4,7 @@ JavaFX app built with Maven.
 
 ## Prerequisites
 
-- Java 11+ (JDK)
+- Java 25+ (JDK)
 - Maven 3.6+
 
 ## Start (run the app)
